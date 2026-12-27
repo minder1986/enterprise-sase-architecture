@@ -1,0 +1,14 @@
+{
+  "currency": "SGD",
+  "horizon_months": 36,
+  "monthly_legacy_per_site": {"mpls": 1300, "backup": 200, "edge": 150},
+  "monthly_target_per_site": {"internet_a": 480, "internet_b": 260, "sdwan": 190, "sse_allocation": 320},
+  "migration_per_site": 1800,
+  "overlap_months": 1,
+  "waves": [
+    {"month": 1, "SG": 1, "MY": 1, "AU": 1},
+    {"month": 3, "SG": 4, "MY": 6, "AU": 5},
+    {"month": 5, "SG": 5, "MY": 6, "AU": 5},
+    {"month": 7, "SG": 5, "MY": 7, "AU": 4}
+  ]
+}
